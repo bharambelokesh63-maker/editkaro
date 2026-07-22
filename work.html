@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Work — Editkaro.in</title>
+<meta name="description" content="Browse the full Editkaro.in portfolio: short-form, long-form, gaming, football, eCommerce, documentary, color grading, anime and ad edits.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html">
+      <span class="logo-mark">●REC</span>
+      <span class="logo-word">EDITKARO<span class="logo-dot">.in</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Primary">
+      <a href="index.html" data-page="index.html">Home</a>
+      <a href="work.html" data-page="work.html">Work</a>
+      <a href="about.html" data-page="about.html">About</a>
+      <a href="contact.html" data-page="contact.html">Contact</a>
+    </nav>
+    <a href="contact.html" class="btn btn-ghost header-cta">Start a Project</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="page-header-hud">
+    <span>SEQ_02</span><span>MEDIA BIN</span><span>18 CLIPS LOADED</span>
+  </div>
+  <h1>The full timeline</h1>
+  <p>Search, filter and shortlist your favourite edits. Everything here updates live — no page reloads.</p>
+</section>
+
+<section class="work" id="work">
+  <div class="toolbar">
+    <div class="search-field">
+      <span class="search-icon" aria-hidden="true">⌕</span>
+      <input type="search" id="searchInput" placeholder="Search clips — “football”, “ad”, “anime”…" aria-label="Search clips">
+    </div>
+    <div class="toolbar-controls">
+      <label class="sort-field">
+        <span>Sort</span>
+        <select id="sortSelect">
+          <option value="newest">Newest first</option>
+          <option value="oldest">Oldest first</option>
+          <option value="shortest">Shortest duration</option>
+          <option value="longest">Longest duration</option>
+          <option value="az">Title A–Z</option>
+        </select>
+      </label>
+      <button class="shortlist-btn" id="shortlistToggle" aria-pressed="false">
+        ♥ Shortlist <span class="count">0</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="timeline-wrap">
+    <div class="playhead" id="playhead" aria-hidden="true"></div>
+    <div class="timeline" id="timeline" role="tablist" aria-label="Filter portfolio by category"></div>
+  </div>
+
+  <div class="result-row">
+    <span id="resultCount">Showing 18 of 18 clips</span>
+    <button class="link-btn" id="clearFilters">Clear all filters</button>
+  </div>
+
+  <div class="grid" id="grid"></div>
+
+  <div class="empty-state" id="emptyState" hidden>
+    <p class="empty-emoji">🎬</p>
+    <h3>No clips match that search</h3>
+    <p>Try a different keyword, switch categories, or clear your filters.</p>
+    <button class="btn btn-outline" id="emptyClear">Clear filters</button>
+  </div>
+</section>
+
+<section class="cta-banner">
+  <h2>Didn't find the exact style you need?</h2>
+  <p>We build custom edit styles around your brand all the time — tell us what you're picturing.</p>
+  <a href="contact.html" class="btn btn-primary">Start a project</a>
+</section>
+
+<footer class="site-footer">
+  <span>© <span id="year"></span> Editkaro.in — All frames reserved.</span>
+  <span class="footer-code">TC 00:00:00:00 → END</span>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/lightbox.js"></script>
+<script src="js/work.js"></script>
+<script>
+  document.getElementById('emptyClear').addEventListener('click', () => document.getElementById('clearFilters').click());
+</script>
+</body>
+</html>

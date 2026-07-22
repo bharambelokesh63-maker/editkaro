@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Editkaro.in — Social-First Video Editing Studio</title>
+<meta name="description" content="Editkaro.in is a social media marketing & video editing agency. Short-form, long-form, gaming, football, eCommerce, documentary, color grading, anime & ad edits.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html">
+      <span class="logo-mark">●REC</span>
+      <span class="logo-word">EDITKARO<span class="logo-dot">.in</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Primary">
+      <a href="index.html" data-page="index.html">Home</a>
+      <a href="work.html" data-page="work.html">Work</a>
+      <a href="about.html" data-page="about.html">About</a>
+      <a href="contact.html" data-page="contact.html">Contact</a>
+    </nav>
+    <a href="contact.html" class="btn btn-ghost header-cta">Start a Project</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-hud">
+    <span class="hud-item">SEQ_01</span>
+    <span class="hud-item">24.00 FPS</span>
+    <span class="hud-item hud-time" id="hudTime">00:00:00:00</span>
+    <span class="hud-item hud-rec"><i></i>REC</span>
+  </div>
+
+  <div class="hero-inner">
+    <p class="eyebrow">Social‑first video editing &amp; content studio</p>
+    <h1 class="hero-title">
+      We cut the<br>
+      <span class="hero-title-outline">boring parts.</span>
+    </h1>
+    <p class="hero-sub">
+      Editkaro.in turns raw footage into scroll‑stopping edits — shorts, ads, gaming
+      montages, football highlights and everything between the in‑point and the out‑point.
+    </p>
+    <div class="hero-actions">
+      <a href="work.html" class="btn btn-primary">View the reel</a>
+      <a href="contact.html" class="btn btn-outline">Start a project</a>
+    </div>
+  </div>
+
+  <div class="scope" aria-hidden="true">
+    <div class="scope-label">L / R MONITOR</div>
+    <div class="waveform" id="waveform"></div>
+  </div>
+
+  <div class="hero-scroll" aria-hidden="true">
+    <span>scroll</span>
+    <div class="scroll-line"><i></i></div>
+  </div>
+</section>
+
+<section class="meta-strip" aria-label="Studio metrics">
+  <div class="meta-item"><span class="meta-label">Clips Delivered</span><span class="meta-value">240+</span></div>
+  <div class="meta-item"><span class="meta-label">Categories</span><span class="meta-value">09</span></div>
+  <div class="meta-item"><span class="meta-label">Avg. Turnaround</span><span class="meta-value">48h</span></div>
+  <div class="meta-item"><span class="meta-label">Codec</span><span class="meta-value">H.264 / ProRes</span></div>
+  <div class="meta-item"><span class="meta-label">Export</span><span class="meta-value">Always On Time</span></div>
+</section>
+
+<!-- ============ CATEGORY TILES ============ -->
+<section class="work" style="padding-top:100px;">
+  <div class="section-head">
+    <p class="eyebrow">Media Bin</p>
+    <h2>Nine tracks, one timeline</h2>
+    <p class="section-sub">Every edit we ship lands in one of these categories. Tap a tile to jump straight to that filter on the Work page.</p>
+  </div>
+  <div class="cat-grid" id="categoryGrid"></div>
+</section>
+
+<!-- ============ FEATURED WORK ============ -->
+<section class="work">
+  <div class="section-head">
+    <p class="eyebrow">Fresh Off The Timeline</p>
+    <h2>Recently delivered</h2>
+    <p class="section-sub">A few of the latest clips out of the bin. Click any card to preview it.</p>
+  </div>
+  <div class="grid" id="featuredGrid"></div>
+  <div class="section-cta">
+    <a href="work.html" class="btn btn-outline">Browse all 18 clips →</a>
+  </div>
+</section>
+
+<!-- ============ CAPABILITIES ============ -->
+<section class="capabilities" id="capabilities">
+  <div class="section-head">
+    <p class="eyebrow">Timeline / Tracks</p>
+    <h2>What runs on every project</h2>
+  </div>
+  <div class="tracks">
+    <div class="track">
+      <span class="track-tag">V3</span>
+      <h3>Hook &amp; Retention Editing</h3>
+      <p>First three seconds engineered to stop the scroll — pattern interrupts, caption pacing, sound design.</p>
+    </div>
+    <div class="track">
+      <span class="track-tag">V2</span>
+      <h3>Color &amp; Grade</h3>
+      <p>Consistent LUTs and per‑shot grading so a brand's feed looks like one continuous frame.</p>
+    </div>
+    <div class="track">
+      <span class="track-tag">V1</span>
+      <h3>Story &amp; Structure</h3>
+      <p>Raw footage assembled into a shape — documentary arcs, highlight reels, ad scripts.</p>
+    </div>
+    <div class="track">
+      <span class="track-tag">A1</span>
+      <h3>Sound &amp; Mix</h3>
+      <p>Beat‑synced cuts, cleaned dialogue, and a mix that holds up on a phone speaker.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA BANNER ============ -->
+<section class="cta-banner">
+  <h2>Got footage sitting in a folder?</h2>
+  <p>Send it over — we'll tell you exactly how we'd cut it, no obligation.</p>
+  <a href="contact.html" class="btn btn-primary">Start a project</a>
+</section>
+
+<footer class="site-footer">
+  <span>© <span id="year"></span> Editkaro.in — All frames reserved.</span>
+  <span class="footer-code">TC 00:00:00:00 → END</span>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/lightbox.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

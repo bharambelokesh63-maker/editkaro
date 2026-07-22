@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin — Editkaro.in</title>
+<meta name="robots" content="noindex, nofollow">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html">
+      <span class="logo-mark">●REC</span>
+      <span class="logo-word">EDITKARO<span class="logo-dot">.in</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Primary">
+      <a href="index.html" data-page="index.html">Home</a>
+      <a href="work.html" data-page="work.html">Work</a>
+      <a href="about.html" data-page="about.html">About</a>
+      <a href="contact.html" data-page="contact.html">Contact</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="page-header-hud">
+    <span>SEQ_00</span><span>ADMIN</span><span>PRIVATE</span>
+  </div>
+  <h1>Submission inbox</h1>
+  <p>Everything sent through the contact form lands here.</p>
+</section>
+
+<section class="admin-wrap">
+
+  <div class="login-panel" id="loginPanel">
+    <form id="loginForm">
+      <label for="adminPassword">Admin password</label>
+      <input type="password" id="adminPassword" placeholder="••••••••" autocomplete="current-password" required>
+      <div class="form-error" id="loginError" hidden></div>
+      <button type="submit" class="btn btn-primary">Enter</button>
+      <p class="form-note">Default password is <code>editkaro2026</code> unless it's been changed in the server's <code>.env</code> file.</p>
+    </form>
+  </div>
+
+  <div class="dash-panel" id="dashPanel" hidden>
+    <div class="admin-toolbar">
+      <span id="submissionCount">0 submissions</span>
+      <div class="admin-toolbar-controls">
+        <select id="statusFilter">
+          <option value="all">All statuses</option>
+          <option value="new">New only</option>
+          <option value="read">Read only</option>
+        </select>
+        <button class="btn-ghost small" id="refreshBtn">Refresh</button>
+        <button class="btn-ghost small" id="logoutBtn">Log out</button>
+      </div>
+    </div>
+
+    <div class="sub-list" id="submissionList"></div>
+
+    <div class="empty-state" id="emptyAdmin" hidden>
+      <p class="empty-emoji">📭</p>
+      <h3>No submissions yet</h3>
+      <p>New messages from the contact form will show up here.</p>
+    </div>
+  </div>
+
+</section>
+
+<footer class="site-footer">
+  <span>© <span id="year"></span> Editkaro.in — All frames reserved.</span>
+  <span class="footer-code">ADMIN / RESTRICTED</span>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>
